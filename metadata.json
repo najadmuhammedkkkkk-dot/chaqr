@@ -1,0 +1,6 @@
+{
+  "name": "ChaQR",
+  "description": "Smart tea-shop table ordering — Scan. Order. Enjoy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
